@@ -28,6 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
+            this.tmrScreensplash = new System.Windows.Forms.Timer(this.components);
             this.SuspendLayout();
             // 
             // Screensplash
@@ -37,11 +39,14 @@
             this.ClientSize = new System.Drawing.Size(284, 261);
             this.Name = "Screensplash";
             this.Text = "Notepad";
+            this.Load += new System.EventHandler(this.Screensplash_Load);
             this.ResumeLayout(false);
 
         }
 
         #endregion
+
+        private System.Windows.Forms.Timer tmrScreensplash;
     }
 }
 

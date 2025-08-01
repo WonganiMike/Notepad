@@ -16,5 +16,10 @@ namespace Notepad
         {
             InitializeComponent();
         }
+
+        private void Screensplash_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
