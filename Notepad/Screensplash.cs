@@ -19,6 +19,15 @@ namespace Notepad
 
         private void Screensplash_Load(object sender, EventArgs e)
         {
+            this.ControlBox = false;
+            tmrScreensplash.Enabled = true;
+            tmrScreensplash.Start();
+        }
+
+        int start = 0;
+
+        private void tmrScreensplash_Tick(object sender, EventArgs e)
+        {
 
         }
     }

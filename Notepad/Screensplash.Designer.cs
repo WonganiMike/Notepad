@@ -32,6 +32,10 @@
             this.tmrScreensplash = new System.Windows.Forms.Timer(this.components);
             this.SuspendLayout();
             // 
+            // tmrScreensplash
+            // 
+            this.tmrScreensplash.Tick += new System.EventHandler(this.tmrScreensplash_Tick);
+            // 
             // Screensplash
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
