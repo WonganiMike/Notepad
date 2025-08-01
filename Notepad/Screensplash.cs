@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace Notepad
 {
-    public partial class Form1 : Form
+    public partial class Screensplash : Form
     {
-        public Form1()
+        public Screensplash()
         {
             InitializeComponent();
         }
