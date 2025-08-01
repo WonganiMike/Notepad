@@ -28,7 +28,17 @@ namespace Notepad
 
         private void tmrScreensplash_Tick(object sender, EventArgs e)
         {
+            start += 1;
+            pbScreensplash.Value = start;
 
+            if (pbScreensplash.Value == 100)
+            {
+                Dashboard dashObj = new Dashboard();
+                dashObj.Show();
+                this.Hide();
+                tmrScreensplash.Stop();
+                tmrScreensplash.Enabled = false;
+            }
         }
     }
 }
